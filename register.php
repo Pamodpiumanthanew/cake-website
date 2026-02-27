@@ -68,7 +68,7 @@
     
 <?php
         if(isset($message)){
-            foreach ($message as $message){
+            foreach ($message as $msg){
                 echo '    <div class="message">
         <span>'.$message.'</span>
 <i class="bi bi-x-circle" onclick="this.parentElement.remove()"></i>
